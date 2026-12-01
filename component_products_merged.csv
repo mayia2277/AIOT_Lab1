@@ -1,0 +1,11 @@
+﻿商品名称,元器件类别,品牌,型号,商品编号,封装,价格,库存,商品链接,采集时间,来源平台,来源文件
+ESPRESSIF ESP32-S3,主控芯片/模组,ESPRESSIF,ESP32-S3,C2913192,,$2.7710,,https://www.lcsc.com/product-detail/C2913192.html,2026-11-30 12:01:11,立创商城,lcsc_existing_products_summary.csv
+Waveshare ESP32-S3,主控芯片/模组,Waveshare,ESP32-S3,C22438991,,$11.7617,,https://www.lcsc.com/product-detail/C22438991.html,2026-11-30 12:01:11,立创商城,lcsc_existing_products_summary.csv
+WiFi及蓝牙模块 Espressif ESP32-S3-WROOM-1U-N16R8,主控芯片/模组,Espressif(乐鑫),ESP32-S3-WROOM-1U-N16R8,G14555862,"SMD,18x19.2mm",￥24.9,650,https://item.hqchip.com/2500415978.html,2026-11-30 14:23:11,华秋商城,hqchip_sample.csv
+WiFi及蓝牙模块 Espressif ESP32-WROVER-E-N16R8,主控芯片/模组,Espressif(乐鑫),ESP32-WROVER-E-N16R8,G6569747,"SMD,31.4x18mm",￥32.994,189,https://item.hqchip.com/2500392288.html,2026-11-30 14:23:11,华秋商城,hqchip_sample.csv
+麦克风 Knowles SPK0641HT4H-1,音频器件,Knowles(楼氏),SPK0641HT4H-1,G4222615,SMD,￥4.35,0,https://item.hqchip.com/2500427335.html,2026-11-30 14:23:12,华秋商城,hqchip_sample.csv
+麦克风 Goertek B4013AM422-42,音频器件,Goertek(歌尔),B4013AM422-42,G14522178,"SMD,D4x1.3mm",,0,https://item.hqchip.com/2500410494.html,2026-11-30 14:23:12,华秋商城,hqchip_sample.csv
+陀螺仪 TDK ICM-42670-P,运动传感器,TDK(东电化),ICM-42670-P,G5436724,LGA-14(2.5x3),￥11,9632,https://item.hqchip.com/2500413884.html,2026-11-30 14:23:12,华秋商城,hqchip_sample.csv
+陀螺仪 SkyMEMS IMU80,运动传感器,SkyMEMS(穹宇测控),IMU80,G14553994,-,￥519.74999,0,https://item.hqchip.com/2500440460.html,2026-11-30 14:23:12,华秋商城,hqchip_sample.csv
+LoRa模块 SEMTECH SX1262IMLTRT,通信模块,SEMTECH(升特),SX1262IMLTRT,G4634529,"SMD,4x4mm",￥19.0314,977,https://item.hqchip.com/2500364904.html,2026-11-30 14:23:19,华秋商城,hqchip_sample.csv
+RF收发器IC SEMTECH SX1276IMLTRT,通信模块,SEMTECH(升特),SX1276IMLTRT,G3327629,QFN-28-EP(6x6),￥31.6705,20,https://item.hqchip.com/2500421945.html,2026-11-30 14:23:24,华秋商城,hqchip_sample.csv
